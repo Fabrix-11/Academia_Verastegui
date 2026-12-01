@@ -1,0 +1,14 @@
+{
+  "name": "contactos-railway",
+  "version": "1.0.0",
+  "description": "Backend en Node.js para conectar contactos.html con Railway",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "mysql2": "^3.11.4"
+  }
+}
